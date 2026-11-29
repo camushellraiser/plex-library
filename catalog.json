@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-11-28T04:00:03+00:00",
+  "updatedAt": "2026-11-29T02:00:05+00:00",
   "movies": [
+    {
+      "title": "Clayface",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "After a brutal attack leaves him disfigured, actor Matt Hagen turns to an experimental medical treatment in the hope of reclaiming his former life. Although the procedure initially restores his appearance, its unpredictable effects transform his body and threaten his sanity, turning his search for recovery into a horrifying descent into violence and revenge.",
+      "addedAt": "2026-11-29T01:35:24+00:00",
+      "tmdbId": 1400940,
+      "poster": "https://image.tmdb.org/t/p/w500/mP4XfTSMBcJgUS9wJLL9xOg1Knv.jpg",
+      "genres": [
+        27,
+        53,
+        878
+      ],
+      "cast": [
+        {
+          "id": 1327945,
+          "name": "Tom Rhys Harries"
+        },
+        {
+          "id": 1537686,
+          "name": "Naomi Ackie"
+        },
+        {
+          "id": 1665,
+          "name": "Eddie Marsan"
+        },
+        {
+          "id": 2978,
+          "name": "Max Minghella"
+        },
+        {
+          "id": 93236,
+          "name": "David Dencik"
+        },
+        {
+          "id": 3286781,
+          "name": "Francesca Corney"
+        }
+      ],
+      "overviewEn": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge."
+    },
     {
       "title": "Doraemon: Nobita's Art World Tales",
       "originalTitle": "映画ドラえもん のび太の絵世界物語",
