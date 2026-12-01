@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-01T03:00:03+00:00",
+  "updatedAt": "2026-12-01T06:00:05+00:00",
   "movies": [
+    {
+      "title": "Whalefall",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "addedAt": "2026-12-01T05:16:45+00:00",
+      "tmdbId": 1255833,
+      "poster": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "genres": [
+        53
+      ],
+      "cast": [
+        {
+          "id": 148992,
+          "name": "Austin Abrams"
+        },
+        {
+          "id": 16851,
+          "name": "Josh Brolin"
+        },
+        {
+          "id": 1951,
+          "name": "Elisabeth Shue"
+        },
+        {
+          "id": 40543,
+          "name": "John Ortiz"
+        },
+        {
+          "id": 530618,
+          "name": "Jane Levy"
+        },
+        {
+          "id": 1568101,
+          "name": "Emily Rudd"
+        }
+      ],
+      "overviewEn": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape."
+    },
+    {
+      "title": "Way of the Warrior Kid",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+      "addedAt": "2026-12-01T05:16:02+00:00",
+      "tmdbId": 1280115,
+      "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "genres": [
+        18
+      ],
+      "cast": [
+        {
+          "id": 73457,
+          "name": "Chris Pratt"
+        },
+        {
+          "id": 3232669,
+          "name": "Jude Hill"
+        },
+        {
+          "id": 1817,
+          "name": "Linda Cardellini"
+        },
+        {
+          "id": 4137457,
+          "name": "Jocko Willink"
+        },
+        {
+          "id": 2822796,
+          "name": "Ava Torres"
+        },
+        {
+          "id": 4923539,
+          "name": "Levi McConaughey"
+        }
+      ],
+      "overviewEn": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school."
+    },
     {
       "title": "Clayface",
       "originalTitle": "",
