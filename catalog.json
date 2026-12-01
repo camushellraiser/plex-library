@@ -1,6 +1,88 @@
 {
-  "updatedAt": "2026-12-01T06:00:05+00:00",
+  "updatedAt": "2026-12-01T14:00:07+00:00",
   "movies": [
+    {
+      "title": "The Samurai and the Prisoner",
+      "originalTitle": "黒牢城",
+      "year": 2026,
+      "overview": "Based on Honobu Yonezawa's novel. Set in 16th century Japan, follows Lord Murashige Araki who, besieged in his castle, confronts mysterious crimes and allies with imprisoned strategist Kanbei Kuroda to uncover the truth.",
+      "addedAt": "2026-12-01T13:58:14+00:00",
+      "tmdbId": 1620313,
+      "poster": "https://image.tmdb.org/t/p/w500/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
+      "genres": [
+        18,
+        36,
+        9648
+      ],
+      "cast": [
+        {
+          "id": 80863,
+          "name": "Masahiro Motoki"
+        },
+        {
+          "id": 585211,
+          "name": "Masaki Suda"
+        },
+        {
+          "id": 120689,
+          "name": "Yuriko Yoshitaka"
+        },
+        {
+          "id": 111640,
+          "name": "Munetaka Aoki"
+        },
+        {
+          "id": 2293426,
+          "name": "Ryota Miyadate"
+        },
+        {
+          "id": 111639,
+          "name": "Tasuku Emoto"
+        }
+      ],
+      "overviewEn": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out."
+    },
+    {
+      "title": "Frosty Nights, Santa Fights",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "The Clausverse faces danger when Jack Frost seeks revenge against Santa Claus for the imprisonment of his father, Sam. Jack begins to turn traditional Christmas into an AI cold celebration, so Santa fights Jack from taking over Christmas.",
+      "addedAt": "2026-12-01T13:56:03+00:00",
+      "tmdbId": 1806266,
+      "poster": "https://image.tmdb.org/t/p/w500/2zaUKHVLrrIcmnWusqTiBCwvP2y.jpg",
+      "genres": [
+        28,
+        14,
+        53
+      ],
+      "cast": [
+        {
+          "id": 6571949,
+          "name": "Chuck McCoy"
+        },
+        {
+          "id": 5127713,
+          "name": "Bryan Spellman"
+        },
+        {
+          "id": 2982247,
+          "name": "Deborah Wolff"
+        },
+        {
+          "id": 6688339,
+          "name": "Romeo Pough"
+        },
+        {
+          "id": 2112216,
+          "name": "Karen Edwards"
+        },
+        {
+          "id": 3959942,
+          "name": "Tameka Diggs"
+        }
+      ],
+      "overviewEn": "The Clausverse faces danger when Jack Frost seeks revenge against Santa Claus for the imprisonment of his father, Sam. Jack begins to turn traditional Christmas into an AI cold celebration, so Santa fights Jack from taking over Christmas."
+    },
     {
       "title": "Whalefall",
       "originalTitle": "",
