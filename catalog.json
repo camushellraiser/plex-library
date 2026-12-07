@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-07T11:00:05+00:00",
+  "updatedAt": "2026-12-07T22:00:05+00:00",
   "movies": [
+    {
+      "title": "Wildwood",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "addedAt": "2026-12-07T21:35:34+00:00",
+      "tmdbId": 791523,
+      "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "genres": [
+        16,
+        12,
+        14
+      ],
+      "cast": [
+        {
+          "id": 1768964,
+          "name": "Peyton Elizabeth Lee"
+        },
+        {
+          "id": 1277188,
+          "name": "Jacob Tremblay"
+        },
+        {
+          "id": 36662,
+          "name": "Carey Mulligan"
+        },
+        {
+          "id": 932967,
+          "name": "Mahershala Ali"
+        },
+        {
+          "id": 20766,
+          "name": "Richard E. Grant"
+        },
+        {
+          "id": 9780,
+          "name": "Angela Bassett"
+        }
+      ],
+      "overviewEn": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra."
+    },
     {
       "title": "Disney in Concert at Neuschwanstein",
       "originalTitle": "",
