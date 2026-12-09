@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-08T11:00:04+00:00",
+  "updatedAt": "2026-12-09T03:00:05+00:00",
   "movies": [
+    {
+      "title": "Black Box",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Vero Airlines Flight 298 from New Orleans to Seattle becomes the center of a chilling supernatural mystery.",
+      "addedAt": "2026-12-09T02:34:39+00:00",
+      "tmdbId": 1321008,
+      "poster": "https://image.tmdb.org/t/p/w500/x6dsUKxz8O5rD3lzayJgvFpW58s.jpg",
+      "genres": [
+        27,
+        53
+      ],
+      "cast": [
+        {
+          "id": 1626604,
+          "name": "Tom Brittney"
+        },
+        {
+          "id": 2276517,
+          "name": "Holly White"
+        },
+        {
+          "id": 1902587,
+          "name": "Betsy Blue-English"
+        },
+        {
+          "id": 3907006,
+          "name": "Dane Whyte O'Hara"
+        },
+        {
+          "id": 2718966,
+          "name": "Kaja Chan"
+        },
+        {
+          "id": 174398,
+          "name": "Georgina Leonidas"
+        }
+      ],
+      "overviewEn": "Vero Airlines Flight 298 from New Orleans to Seattle becomes the center of a chilling supernatural mystery."
+    },
     {
       "title": "Wildwood",
       "originalTitle": "",
