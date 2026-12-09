@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-09T17:00:06+00:00",
+  "updatedAt": "2026-12-09T22:00:05+00:00",
   "movies": [
+    {
+      "title": "Ghost Town",
+      "originalTitle": "",
+      "year": 2008,
+      "overview": "Bertram Pincus is a man whose people skills leave much to be desired. When Pincus dies unexpectedly, but is miraculously revived after seven minutes, he wakes up to discover that he now has the annoying ability to see ghosts.",
+      "addedAt": "2026-12-09T21:45:51+00:00",
+      "tmdbId": 12797,
+      "poster": "https://image.tmdb.org/t/p/w500/b8VS14DwpLlugTxVWSllYU0Gjn5.jpg",
+      "genres": [
+        35,
+        10749,
+        18,
+        14
+      ],
+      "cast": [
+        {
+          "id": 17835,
+          "name": "Ricky Gervais"
+        },
+        {
+          "id": 17141,
+          "name": "Greg Kinnear"
+        },
+        {
+          "id": 4939,
+          "name": "Téa Leoni"
+        },
+        {
+          "id": 20215,
+          "name": "Billy Campbell"
+        },
+        {
+          "id": 20644,
+          "name": "Aasif Mandvi"
+        },
+        {
+          "id": 13314,
+          "name": "Dana Ivey"
+        }
+      ],
+      "overviewEn": "Bertram Pincus, a cranky, people-hating Manhattan dentist, develops the unwelcome ability to see dead people. Really annoying dead people. Even worse, they all want something from him, particularly Frank Herlihy, a smooth-talking ghost, who pesters him into a romantic scheme involving his widow Gwen. They are soon entangled in a hilarious predicament between the now and the hereafter!"
+    },
     {
       "title": "They Live",
       "originalTitle": "",
