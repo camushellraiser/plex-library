@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-09T03:00:05+00:00",
+  "updatedAt": "2026-12-09T17:00:06+00:00",
   "movies": [
+    {
+      "title": "They Live",
+      "originalTitle": "",
+      "year": 1988,
+      "overview": "Nada, a down-on-his-luck construction worker, discovers a pair of special sunglasses. Wearing them, he is able to see the world as it really is: people being bombarded by media and government with messages like \"Stay Asleep,\" \"No Imagination,\" \"Submit to Authority.\" Even scarier is that he is able to see that some usually normal-looking people are in fact ugly aliens in charge of the massive campaign to keep humans subdued.",
+      "addedAt": "2026-12-09T16:19:04+00:00",
+      "tmdbId": 8337,
+      "poster": "https://image.tmdb.org/t/p/w500/ngnybFTuopfbfmmEeX9jjBQQmF6.jpg",
+      "genres": [
+        878,
+        28,
+        53
+      ],
+      "cast": [
+        {
+          "id": 44240,
+          "name": "Roddy Piper"
+        },
+        {
+          "id": 65827,
+          "name": "Keith David"
+        },
+        {
+          "id": 41229,
+          "name": "Meg Foster"
+        },
+        {
+          "id": 54564,
+          "name": "George Buck Flower"
+        },
+        {
+          "id": 6916,
+          "name": "Peter Jason"
+        },
+        {
+          "id": 54565,
+          "name": "Raymond St. Jacques"
+        }
+      ],
+      "overviewEn": "A lone drifter stumbles upon a unique pair of sunglasses that reveal aliens are systematically gaining control of the Earth by masquerading as humans and lulling the public into submission."
+    },
     {
       "title": "Black Box",
       "originalTitle": "",
