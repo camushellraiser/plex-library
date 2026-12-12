@@ -1,6 +1,37 @@
 {
-  "updatedAt": "2026-12-12T04:00:05+00:00",
+  "updatedAt": "2026-12-12T05:00:05+00:00",
   "movies": [
+    {
+      "title": "NAZA",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Filmed at night from Tel Aviv rooftops as the city carries on below, this documentary examines the systems Israel used to select targets and approve strikes that killed civilians in Gaza after 7 October 2023.",
+      "addedAt": "2026-12-12T04:57:37+00:00",
+      "tmdbId": 1755291,
+      "poster": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
+      "genres": [
+        99
+      ],
+      "cast": [
+        {
+          "id": 4487239,
+          "name": "Yuval Abraham"
+        },
+        {
+          "id": 125825,
+          "name": "Benjamin Netanyahu"
+        },
+        {
+          "id": 4330909,
+          "name": "Isaac Herzog"
+        },
+        {
+          "id": 1355087,
+          "name": "Yoav Gallant"
+        }
+      ],
+      "overviewEn": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians."
+    },
     {
       "title": "Bad Day",
       "originalTitle": "",
