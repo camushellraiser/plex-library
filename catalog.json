@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-11T23:00:03+00:00",
+  "updatedAt": "2026-12-12T04:00:05+00:00",
   "movies": [
+    {
+      "title": "Bad Day",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "A single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced.",
+      "addedAt": "2026-12-12T03:23:57+00:00",
+      "tmdbId": 1515392,
+      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "genres": [
+        35
+      ],
+      "cast": [
+        {
+          "id": 6941,
+          "name": "Cameron Diaz"
+        },
+        {
+          "id": 18977,
+          "name": "Ed O'Neill"
+        },
+        {
+          "id": 3631835,
+          "name": "John Higgins"
+        },
+        {
+          "id": 1496341,
+          "name": "Jessica Belkin"
+        },
+        {
+          "id": 1761634,
+          "name": "Rhenzy Feliz"
+        },
+        {
+          "id": 1075037,
+          "name": "Danielle Brooks"
+        }
+      ],
+      "overviewEn": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter."
+    },
     {
       "title": "Ghost Town",
       "originalTitle": "",
