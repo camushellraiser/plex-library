@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-12T05:00:05+00:00",
+  "updatedAt": "2026-12-12T06:00:05+00:00",
   "movies": [
+    {
+      "title": "The Gallerist",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "A gallerist, driven by desperation, hatches a scheme to sell a dead guy at Art Basel Miami.",
+      "addedAt": "2026-12-12T05:52:24+00:00",
+      "tmdbId": 1379537,
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "genres": [
+        35,
+        18
+      ],
+      "cast": [
+        {
+          "id": 524,
+          "name": "Natalie Portman"
+        },
+        {
+          "id": 974169,
+          "name": "Jenna Ortega"
+        },
+        {
+          "id": 1922,
+          "name": "Catherine Zeta-Jones"
+        },
+        {
+          "id": 1180099,
+          "name": "Da'Vine Joy Randolph"
+        },
+        {
+          "id": 58225,
+          "name": "Zach Galifianakis"
+        },
+        {
+          "id": 1225953,
+          "name": "Sterling K. Brown"
+        }
+      ],
+      "overviewEn": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police."
+    },
     {
       "title": "NAZA",
       "originalTitle": "",
