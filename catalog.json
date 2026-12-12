@@ -1,6 +1,129 @@
 {
-  "updatedAt": "2026-12-12T11:00:05+00:00",
+  "updatedAt": "2026-12-12T12:00:06+00:00",
   "movies": [
+    {
+      "title": "Quantum Supremacy",
+      "originalTitle": "",
+      "year": 2025,
+      "overview": "In a future threatened by rogue robots and an all-powerful AI, Captain Monroe and his crew race to prevent humanity's downfall.",
+      "addedAt": "2026-12-12T11:08:42+00:00",
+      "tmdbId": 1297311,
+      "poster": "https://image.tmdb.org/t/p/w500/oU9td2mvEu04rLGlynziVmNo16b.jpg",
+      "genres": [
+        878,
+        16,
+        12,
+        28
+      ],
+      "cast": [
+        {
+          "id": 9777,
+          "name": "Cuba Gooding Jr."
+        },
+        {
+          "id": 4743047,
+          "name": "Mike Ayiotis"
+        },
+        {
+          "id": 6280167,
+          "name": "Storm Watters"
+        },
+        {
+          "id": 5222671,
+          "name": "Andrew Helbig"
+        },
+        {
+          "id": 3297583,
+          "name": "Richie Ammons"
+        },
+        {
+          "id": 6280168,
+          "name": "Art Brown"
+        }
+      ],
+      "overviewEn": "In a future threatened by rogue robots and an all-powerful AI, Captain Monroe and his crew race to prevent humanity's downfall in Quantum Supremacy."
+    },
+    {
+      "title": "Catch Me If You Can",
+      "originalTitle": "",
+      "year": 2002,
+      "overview": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+      "addedAt": "2026-12-12T11:06:59+00:00",
+      "tmdbId": 640,
+      "poster": "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
+      "genres": [
+        18,
+        80
+      ],
+      "cast": [
+        {
+          "id": 6193,
+          "name": "Leonardo DiCaprio"
+        },
+        {
+          "id": 31,
+          "name": "Tom Hanks"
+        },
+        {
+          "id": 4690,
+          "name": "Christopher Walken"
+        },
+        {
+          "id": 8349,
+          "name": "Martin Sheen"
+        },
+        {
+          "id": 136761,
+          "name": "Nathalie Baye"
+        },
+        {
+          "id": 9273,
+          "name": "Amy Adams"
+        }
+      ],
+      "overviewEn": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit."
+    },
+    {
+      "title": "Collateral",
+      "originalTitle": "",
+      "year": 2004,
+      "overview": "A cab driver finds himself the hostage of an engaging contract killer as he makes his rounds from hit to hit during one night in Los Angeles.",
+      "addedAt": "2026-12-12T11:01:34+00:00",
+      "tmdbId": 1538,
+      "poster": "https://image.tmdb.org/t/p/w500/nV5316WUsVij8sVXLCF1g7TFitg.jpg",
+      "genres": [
+        18,
+        80,
+        53
+      ],
+      "cast": [
+        {
+          "id": 500,
+          "name": "Tom Cruise"
+        },
+        {
+          "id": 134,
+          "name": "Jamie Foxx"
+        },
+        {
+          "id": 9575,
+          "name": "Jada Pinkett Smith"
+        },
+        {
+          "id": 103,
+          "name": "Mark Ruffalo"
+        },
+        {
+          "id": 36602,
+          "name": "Peter Berg"
+        },
+        {
+          "id": 3810,
+          "name": "Javier Bardem"
+        }
+      ],
+      "overviewEn": "Cab driver Max picks up a man who offers him $600 to drive him around. But the promise of easy money sours when Max realizes his fare is an assassin."
+    },
     {
       "title": "Léon: The Professional",
       "originalTitle": "Léon",
