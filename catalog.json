@@ -1,6 +1,112 @@
 {
-  "updatedAt": "2026-12-12T06:00:05+00:00",
+  "updatedAt": "2026-12-12T07:00:06+00:00",
   "movies": [
+    {
+      "title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+      "originalTitle": "Interstella 5555",
+      "year": 2003,
+      "overview": "Four talented alien musicians are kidnapped by a record producer who disguises them as humans and has them reprogrammed to forget their real identities and play soulless corporate pop as The Crescendolls.",
+      "addedAt": "2026-12-12T06:36:35+00:00",
+      "tmdbId": 11049,
+      "poster": "https://image.tmdb.org/t/p/w500/n0K6mjU8aVnag2mi93FuvJsjZi.jpg",
+      "genres": [
+        16,
+        878,
+        10402,
+        12
+      ],
+      "cast": [
+        {
+          "id": 67923,
+          "name": "Romanthony"
+        },
+        {
+          "id": 14598,
+          "name": "Thomas Bangalter"
+        }
+      ],
+      "overviewEn": "Four talented alien musicians are kidnapped by a record producer who disguises them as humans. Shep, a space pilot in love with bass player Stella, follows them to Earth. Reprogrammed to forget their real identities and renamed The Crescendolls, the group quickly becomes a huge success playing soulless corporate pop. At a concert, Shep manages to free all the musicians except Stella, and the band sets out to rediscover who they really are — and to rescue Stella."
+    },
+    {
+      "title": "Face/Off",
+      "originalTitle": "",
+      "year": 1997,
+      "overview": "In order to foil a terrorist plot, an FBI agent undergoes facial transplant surgery and assumes the identity of a criminal mastermind. The plan turns sour when the criminal wakes up prematurely and seeks revenge.",
+      "addedAt": "2026-12-12T06:35:36+00:00",
+      "tmdbId": 754,
+      "poster": "https://image.tmdb.org/t/p/w500/aYZDYdiMym5xEkSs4BrJMXFdZ9g.jpg",
+      "genres": [
+        28,
+        80,
+        878
+      ],
+      "cast": [
+        {
+          "id": 8891,
+          "name": "John Travolta"
+        },
+        {
+          "id": 2963,
+          "name": "Nicolas Cage"
+        },
+        {
+          "id": 11148,
+          "name": "Joan Allen"
+        },
+        {
+          "id": 4941,
+          "name": "Alessandro Nivola"
+        },
+        {
+          "id": 11150,
+          "name": "Gina Gershon"
+        },
+        {
+          "id": 11149,
+          "name": "Dominique Swain"
+        }
+      ],
+      "overviewEn": "In order to foil a terrorist plot, an FBI agent undergoes facial transplant surgery and assumes the identity of a criminal mastermind. The plan turns sour when the criminal wakes up prematurely and seeks revenge."
+    },
+    {
+      "title": "Nazi Zombies",
+      "originalTitle": "",
+      "year": 2025,
+      "overview": "Girlfriends practicing witchcraft near a WWII burial ground accidentally awaken a band of blood-thirsty Nazi Zombies.",
+      "addedAt": "2026-12-12T06:25:57+00:00",
+      "tmdbId": 1323797,
+      "poster": "https://image.tmdb.org/t/p/w500/gjfusuGc2e46CgU9EqaM8bGaDMl.jpg",
+      "genres": [
+        27
+      ],
+      "cast": [
+        {
+          "id": 4466106,
+          "name": "Tash Chant"
+        },
+        {
+          "id": 3351566,
+          "name": "Julia Quayle"
+        },
+        {
+          "id": 4860765,
+          "name": "Amber Olivia"
+        },
+        {
+          "id": 5017291,
+          "name": "Grace Gallagher"
+        },
+        {
+          "id": 5719402,
+          "name": "Cain Caingsta-Magee"
+        },
+        {
+          "id": 4138362,
+          "name": "Amanda Jane York"
+        }
+      ],
+      "overviewEn": "Girlfriends practicing witchcraft near a WWII burial ground accidentally awaken a band of blood-thirsty Nazi Zombies"
+    },
     {
       "title": "The Gallerist",
       "originalTitle": "",
