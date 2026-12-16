@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-16T10:00:04+00:00",
+  "updatedAt": "2026-12-16T16:00:04+00:00",
   "movies": [
+    {
+      "title": "You Can't Leave",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "A search for a missing friend turns into a supernatural nightmare. In a dark forest, an abandoned cabin hides an ancient evil. As night falls, friends must survive pursuit, escape the shadows, and uncover the truth before it's too late.",
+      "addedAt": "2026-12-16T15:42:49+00:00",
+      "tmdbId": 1760638,
+      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "genres": [
+        27,
+        9648,
+        53
+      ],
+      "cast": [
+        {
+          "id": 984680,
+          "name": "Spencer Boldman"
+        },
+        {
+          "id": 1428077,
+          "name": "Paola Andino"
+        },
+        {
+          "id": 1317688,
+          "name": "Taylor Murphy"
+        },
+        {
+          "id": 2684203,
+          "name": "Cameron Inman"
+        },
+        {
+          "id": 1099744,
+          "name": "Kristos Andrews"
+        },
+        {
+          "id": 110999,
+          "name": "Joe Nemmers"
+        }
+      ],
+      "overviewEn": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night falls, they must survive the shadows and uncover the truth before it is too late."
+    },
     {
       "title": "Paper Tiger",
       "originalTitle": "",
