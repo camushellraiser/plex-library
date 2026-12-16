@@ -1,6 +1,87 @@
 {
-  "updatedAt": "2026-12-15T13:00:03+00:00",
+  "updatedAt": "2026-12-16T03:00:06+00:00",
   "movies": [
+    {
+      "title": "I Play Rocky",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "A true account of an unknown actor who believed he wasn't meant to just write \"Rocky\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds.",
+      "addedAt": "2026-12-16T02:25:59+00:00",
+      "tmdbId": 1286656,
+      "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "genres": [
+        18,
+        36
+      ],
+      "cast": [
+        {
+          "id": 1496755,
+          "name": "Anthony Ippolito"
+        },
+        {
+          "id": 1285,
+          "name": "AnnaSophia Robb"
+        },
+        {
+          "id": 1211946,
+          "name": "P.J. Byrne"
+        },
+        {
+          "id": 20286,
+          "name": "Toby Kebbell"
+        },
+        {
+          "id": 45405,
+          "name": "Jay Duplass"
+        },
+        {
+          "id": 72638,
+          "name": "Tracy Letts"
+        }
+      ],
+      "overviewEn": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role."
+    },
+    {
+      "title": "Hershey",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Driven by grit and relentless optimism, Milton Hershey climbs from bankruptcy to candy-making success. But when his wife falls ill, she inspires an even bolder dream: using their fortune to build a lasting legacy.",
+      "addedAt": "2026-12-16T02:24:48+00:00",
+      "tmdbId": 1461490,
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "genres": [
+        18,
+        36,
+        10749
+      ],
+      "cast": [
+        {
+          "id": 168877,
+          "name": "Finn Wittrock"
+        },
+        {
+          "id": 109513,
+          "name": "Alexandra Daddario"
+        },
+        {
+          "id": 2394,
+          "name": "Alan Ruck"
+        },
+        {
+          "id": 21125,
+          "name": "Richard Kind"
+        },
+        {
+          "id": 82167,
+          "name": "David Costabile"
+        },
+        {
+          "id": 5433694,
+          "name": "James Kelly"
+        }
+      ],
+      "overviewEn": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need."
+    },
     {
       "title": "Quantum Supremacy",
       "originalTitle": "",
