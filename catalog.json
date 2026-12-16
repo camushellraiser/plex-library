@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-16T03:00:06+00:00",
+  "updatedAt": "2026-12-16T04:00:05+00:00",
   "movies": [
+    {
+      "title": "Paper Tiger",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Irwin, Linda, and their two children lead a happy lower-middle-class life in Queens – if only they had a little more money. But then Irwin's ever-impressive brother Gary, a former cop who still keeps a revolver tucked into his sock, comes along with a proposition that promises prosperity: teaming up with some Russian immigrants in the construction business. The work begins, and with it Irwin's innocence shatters with deafening, fatal finality.",
+      "addedAt": "2026-12-16T03:34:24+00:00",
+      "tmdbId": 1381273,
+      "poster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "genres": [
+        80,
+        18,
+        53
+      ],
+      "cast": [
+        {
+          "id": 1023139,
+          "name": "Adam Driver"
+        },
+        {
+          "id": 996701,
+          "name": "Miles Teller"
+        },
+        {
+          "id": 1245,
+          "name": "Scarlett Johansson"
+        },
+        {
+          "id": 5267696,
+          "name": "Gavin Goudey"
+        },
+        {
+          "id": 3248827,
+          "name": "Roman Engel"
+        },
+        {
+          "id": 161939,
+          "name": "Cindy Katz"
+        }
+      ],
+      "overviewEn": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+    },
     {
       "title": "I Play Rocky",
       "originalTitle": "",
