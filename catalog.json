@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-16T16:00:04+00:00",
+  "updatedAt": "2026-12-17T04:00:05+00:00",
   "movies": [
+    {
+      "title": "The Only Living Pickpocket in New York",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "addedAt": "2026-12-17T03:55:27+00:00",
+      "tmdbId": 1458099,
+      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+      "genres": [
+        80,
+        18,
+        53
+      ],
+      "cast": [
+        {
+          "id": 1241,
+          "name": "John Turturro"
+        },
+        {
+          "id": 2348730,
+          "name": "Will Price"
+        },
+        {
+          "id": 884,
+          "name": "Steve Buscemi"
+        },
+        {
+          "id": 4808,
+          "name": "Giancarlo Esposito"
+        },
+        {
+          "id": 8944,
+          "name": "Jamie Lee Curtis"
+        },
+        {
+          "id": 61134,
+          "name": "Tatiana Maslany"
+        }
+      ],
+      "overviewEn": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family."
+    },
     {
       "title": "You Can't Leave",
       "originalTitle": "",
