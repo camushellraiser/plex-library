@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-17T15:00:05+00:00",
+  "updatedAt": "2026-12-17T18:00:05+00:00",
   "movies": [
+    {
+      "title": "Ramayana: Rise of a Legend",
+      "originalTitle": "रामायणम्",
+      "year": 2026,
+      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "addedAt": "2026-12-17T17:20:14+00:00",
+      "tmdbId": 656908,
+      "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "genres": [
+        28,
+        12,
+        14
+      ],
+      "cast": [
+        {
+          "id": 85034,
+          "name": "Ranbir Kapoor"
+        },
+        {
+          "id": 1293681,
+          "name": "Yash"
+        },
+        {
+          "id": 1473119,
+          "name": "Sai Pallavi"
+        },
+        {
+          "id": 1252841,
+          "name": "Ravi Dubey"
+        },
+        {
+          "id": 1228593,
+          "name": "Arun Govil"
+        },
+        {
+          "id": 110298,
+          "name": "Shobana"
+        }
+      ],
+      "overviewEn": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
+    },
     {
       "title": "No Me Sigas",
       "originalTitle": "No me sigas",
