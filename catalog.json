@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-18T05:00:05+00:00",
+  "updatedAt": "2026-12-18T19:00:06+00:00",
   "movies": [
+    {
+      "title": "Killing Castro",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
+      "addedAt": "2026-12-18T18:24:54+00:00",
+      "tmdbId": 1213643,
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "genres": [
+        18,
+        36
+      ],
+      "cast": [
+        {
+          "id": 935201,
+          "name": "Diego Boneta"
+        },
+        {
+          "id": 1185997,
+          "name": "Xolo Maridueña"
+        },
+        {
+          "id": 1884703,
+          "name": "KiKi Layne"
+        },
+        {
+          "id": 1158,
+          "name": "Al Pacino"
+        },
+        {
+          "id": 23498,
+          "name": "Alexander Ludwig"
+        },
+        {
+          "id": 1446825,
+          "name": "Kendrick Sampson"
+        }
+      ],
+      "overviewEn": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary."
+    },
     {
       "title": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
       "originalTitle": "",
