@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T14:00:05+00:00",
+  "updatedAt": "2026-12-20T21:00:05+00:00",
   "movies": [
+    {
+      "title": "The Newcomer",
+      "originalTitle": "",
+      "year": null,
+      "overview": "It's a tale of group acceptance and it's outcome.",
+      "addedAt": "2026-12-20T20:12:37+00:00",
+      "tmdbId": 351303,
+      "poster": "",
+      "genres": [
+        16
+      ],
+      "cast": [],
+      "overviewEn": "Made circa the era when a panda was the current zoological stellar attraction (and rarity) in American zoos. Here, a baby panda is getting all the attention in the zoo by visitors and staff, and this rouses jealously in the other animals, especially the lion. The lion breaks out of its cage and is chasing the panda around the zoo (with a meal in mind) but the panda is rescued by a kangaroo."
+    },
     {
       "title": "Rain Catcher",
       "originalTitle": "Rain Catcher",
