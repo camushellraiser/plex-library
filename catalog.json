@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-19T20:00:03+00:00",
+  "updatedAt": "2026-12-20T14:00:05+00:00",
   "movies": [
+    {
+      "title": "Rain Catcher",
+      "originalTitle": "Rain Catcher",
+      "year": 2026,
+      "overview": "A voyeuristic photographer gets a taste of his own medicine when he falls victim to a mysterious female stalker who appears in his photos. The man descends into an infernal journey to uncover her identity before she destroy his life.",
+      "addedAt": "2026-12-20T13:51:34+00:00",
+      "tmdbId": 1692422,
+      "poster": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+      "genres": [
+        18,
+        53,
+        9648
+      ],
+      "cast": [
+        {
+          "id": 1693436,
+          "name": "Dudley O'Shaughnessy"
+        },
+        {
+          "id": 2234003,
+          "name": "Jessie Mei Li"
+        },
+        {
+          "id": 1051058,
+          "name": "Lorenzo Richelmy"
+        },
+        {
+          "id": 1264979,
+          "name": "Youssef Kerkour"
+        },
+        {
+          "id": 71083,
+          "name": "Kate Dickie"
+        },
+        {
+          "id": 3571288,
+          "name": "Iris Law"
+        }
+      ],
+      "overviewEn": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name."
+    },
     {
       "title": "Killing Castro",
       "originalTitle": "",
