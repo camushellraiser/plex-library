@@ -1,6 +1,89 @@
 {
-  "updatedAt": "2026-12-21T01:00:06+00:00",
+  "updatedAt": "2026-12-21T03:00:07+00:00",
   "movies": [
+    {
+      "title": "Tuner",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "A talented piano tuner who suffers from hyperacusis discovers an unexpected aptitude for cracking safes, turning his life upside down.",
+      "addedAt": "2026-12-21T02:20:33+00:00",
+      "tmdbId": 1340206,
+      "poster": "https://image.tmdb.org/t/p/w500/kyM60vcgf7lfofmZB4F5Rj7OrHW.jpg",
+      "genres": [
+        80,
+        10749,
+        10402
+      ],
+      "cast": [
+        {
+          "id": 3477880,
+          "name": "Leo Woodall"
+        },
+        {
+          "id": 4483,
+          "name": "Dustin Hoffman"
+        },
+        {
+          "id": 1259880,
+          "name": "Lior Raz"
+        },
+        {
+          "id": 2378813,
+          "name": "Havana Rose Liu"
+        },
+        {
+          "id": 41640,
+          "name": "Tovah Feldshuh"
+        },
+        {
+          "id": 1715727,
+          "name": "Gil Cohen"
+        }
+      ],
+      "overviewEn": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down."
+    },
+    {
+      "title": "Arco",
+      "originalTitle": "",
+      "year": 2025,
+      "overview": "In 2075, a girl witnesses a mysterious boy in a rainbow suit fall from the sky. He comes from an idyllic far future where time travel is possible. She shelters him and will do whatever it takes to help him return to his time.",
+      "addedAt": "2026-12-21T02:01:56+00:00",
+      "tmdbId": 804370,
+      "poster": "https://image.tmdb.org/t/p/w500/mWlvHFxTDhq9O5WSOHywa32QIez.jpg",
+      "genres": [
+        16,
+        12,
+        10751,
+        878
+      ],
+      "cast": [
+        {
+          "id": 4115114,
+          "name": "Margot Ringard Oldra"
+        },
+        {
+          "id": 5443009,
+          "name": "Oscar Tresanini"
+        },
+        {
+          "id": 5813796,
+          "name": "Nathanaël Perrot"
+        },
+        {
+          "id": 1096167,
+          "name": "Alma Jodorowsky"
+        },
+        {
+          "id": 145120,
+          "name": "Swann Arlaud"
+        },
+        {
+          "id": 992623,
+          "name": "Vincent Macaigne"
+        }
+      ],
+      "overviewEn": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era."
+    },
     {
       "title": "Don't Move",
       "originalTitle": "",
