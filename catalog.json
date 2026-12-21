@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-20T21:00:05+00:00",
+  "updatedAt": "2026-12-21T01:00:06+00:00",
   "movies": [
+    {
+      "title": "Don't Move",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Follows a prehistoric arachnid that terrifies a stranded group of campers who hike into the wrong woods. Based on the spine-tingling horror novel from the actor best known as \"Murr\" on TV's Impractical Jokers.",
+      "addedAt": "2026-12-21T00:06:16+00:00",
+      "tmdbId": 1375161,
+      "poster": "https://image.tmdb.org/t/p/w500/uh0ZSdM8iOQgHwnUlhhanP8Dkl6.jpg",
+      "genres": [
+        27,
+        53
+      ],
+      "cast": [
+        {
+          "id": 116882,
+          "name": "Lyndsy Fonseca"
+        },
+        {
+          "id": 4264391,
+          "name": "Russ"
+        },
+        {
+          "id": 59216,
+          "name": "Tom Cavanagh"
+        },
+        {
+          "id": 1446320,
+          "name": "Hunter King"
+        },
+        {
+          "id": 1853836,
+          "name": "Joseph Lee Anderson"
+        },
+        {
+          "id": 71403,
+          "name": "Rob Riggle"
+        }
+      ],
+      "overviewEn": "Follows a prehistoric arachnid that terrifies a stranded group of campers who hike into the wrong woods. Based on the spine-tingling horror novel from the actor best known as \"Murr\" on TV's Impractical Jokers."
+    },
     {
       "title": "The Newcomer",
       "originalTitle": "",
