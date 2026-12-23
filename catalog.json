@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-22T05:00:03+00:00",
+  "updatedAt": "2026-12-23T03:00:05+00:00",
   "movies": [
+    {
+      "title": "Glasses",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "A group of people come together to test an exciting and experimental new technology. But it quickly turns into a deadly game of survival as the technology turns against them.",
+      "addedAt": "2026-12-23T02:52:41+00:00",
+      "tmdbId": 1768871,
+      "poster": "https://image.tmdb.org/t/p/w500/9rsoy7wI16mBJtzxAoLsonxL9.jpg",
+      "genres": [
+        878,
+        53
+      ],
+      "cast": [
+        {
+          "id": 5050852,
+          "name": "Joel Kayima"
+        },
+        {
+          "id": 3108507,
+          "name": "Jennifer Beatty"
+        },
+        {
+          "id": 2085835,
+          "name": "Makha Mthembu"
+        },
+        {
+          "id": 4445689,
+          "name": "Joshua David Smith"
+        },
+        {
+          "id": 2775725,
+          "name": "Whitney Montgomery"
+        },
+        {
+          "id": 5865504,
+          "name": "Jeff Verge"
+        }
+      ],
+      "overviewEn": "A group of people come together to test an exciting and experimental new technology. But it quickly turns into a deadly game of survival as the technology turns against them."
+    },
     {
       "title": "Truth & Treason",
       "originalTitle": "",
