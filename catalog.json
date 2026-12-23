@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-23T03:00:05+00:00",
+  "updatedAt": "2026-12-23T13:00:19+00:00",
   "movies": [
+    {
+      "title": "Trauma or, Monsters All",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "LARRY FESSENDEN'S TRAUMA OR, MONSTERS ALL sees the striking return of the vampiric Sam, played by Fessenden, from his 1995 classic HABIT, alongside modern Prometheus creation Adam, portrayed once more by Alex Breaux from Fessenden's 2019 festival favorite DEPRAVED. Joining them is the lycanthropic Charley Barrett (Alex Hurt), from the filmmaker's most recent creature feature, BLACKOUT (2023).",
+      "addedAt": "2026-12-23T13:00:00+00:00",
+      "tmdbId": 1525810,
+      "poster": "https://image.tmdb.org/t/p/w500/zTZ3gcwVl1vM5sEj866ucu6XwPX.jpg",
+      "genres": [
+        27
+      ],
+      "cast": [
+        {
+          "id": 3499146,
+          "name": "Laëtitia Hollard"
+        },
+        {
+          "id": 4626651,
+          "name": "Aitana Doyle"
+        },
+        {
+          "id": 56542,
+          "name": "Addison Timlin"
+        },
+        {
+          "id": 1742861,
+          "name": "Alex Hurt"
+        },
+        {
+          "id": 1644666,
+          "name": "Alex Breaux"
+        },
+        {
+          "id": 31268,
+          "name": "Larry Fessenden"
+        }
+      ],
+      "overviewEn": "An aspiring author gets more than she bargained for when she writes an article for the local paper about her small town’s dark history, prompting unwanted speculation on what monsters may lie within."
+    },
     {
       "title": "Glasses",
       "originalTitle": "",
