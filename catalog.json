@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-25T18:00:04+00:00",
+  "updatedAt": "2026-12-25T21:00:06+00:00",
   "movies": [
+    {
+      "title": "How the Grinch Stole Christmas",
+      "originalTitle": "",
+      "year": 2000,
+      "overview": "Inside a snowflake exists the magical land of Whoville, wherein live the Whos, an almost-mutated sort of Munchkin-like people who all love Christmas. Just outside of their beloved town lives the Grinch (Jim Carrey), a nasty creature that hates Christmas and plans to steal it from the Whos, which he equally abhors. Little Cindy Lou Who (Taylor Momsen) decides to befriend the Grinch.",
+      "addedAt": "2026-12-25T20:47:53+00:00",
+      "tmdbId": 8871,
+      "poster": "https://image.tmdb.org/t/p/w500/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+      "genres": [
+        10751,
+        35,
+        14
+      ],
+      "cast": [
+        {
+          "id": 206,
+          "name": "Jim Carrey"
+        },
+        {
+          "id": 20480,
+          "name": "Taylor Momsen"
+        },
+        {
+          "id": 4175,
+          "name": "Jeffrey Tambor"
+        },
+        {
+          "id": 11870,
+          "name": "Christine Baranski"
+        },
+        {
+          "id": 58549,
+          "name": "Bill Irwin"
+        },
+        {
+          "id": 28640,
+          "name": "Molly Shannon"
+        }
+      ],
+      "overviewEn": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart..."
+    },
     {
       "title": "Untitled Cliff Booth Movie",
       "originalTitle": "",
