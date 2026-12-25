@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T21:00:06+00:00",
+  "updatedAt": "2026-12-25T22:00:05+00:00",
   "movies": [
+    {
+      "title": "Gremlins the Rough Cut V3 3 2 1",
+      "originalTitle": "",
+      "year": null,
+      "overview": "",
+      "addedAt": "2026-12-25T21:58:11+00:00",
+      "tmdbId": null,
+      "poster": "",
+      "genres": [],
+      "cast": []
+    },
     {
       "title": "How the Grinch Stole Christmas",
       "originalTitle": "",
