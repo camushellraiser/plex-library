@@ -1,6 +1,89 @@
 {
-  "updatedAt": "2026-12-25T22:00:05+00:00",
+  "updatedAt": "2026-12-26T01:00:06+00:00",
   "movies": [
+    {
+      "title": "Gremlins",
+      "originalTitle": "",
+      "year": null,
+      "overview": "",
+      "addedAt": "2026-12-26T00:55:05+00:00",
+      "tmdbId": 927,
+      "poster": "https://image.tmdb.org/t/p/w500/72Y1X9pMSjXQ7mKB6pBEoMhL0OQ.jpg",
+      "genres": [
+        14,
+        27,
+        35
+      ],
+      "cast": [
+        {
+          "id": 16170,
+          "name": "Zach Galligan"
+        },
+        {
+          "id": 16171,
+          "name": "Phoebe Cates"
+        },
+        {
+          "id": 16166,
+          "name": "Hoyt Axton"
+        },
+        {
+          "id": 1070,
+          "name": "Frances Lee McCain"
+        },
+        {
+          "id": 3034,
+          "name": "Corey Feldman"
+        },
+        {
+          "id": 16103,
+          "name": "Keye Luke"
+        }
+      ],
+      "overviewEn": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve."
+    },
+    {
+      "title": "For Greater Glory: The True Story of Cristiada",
+      "originalTitle": "",
+      "year": 2012,
+      "overview": "What price would you pay for freedom? In the exhilarating action epic FOR GREATER GLORY, an impassioned group of men and women make the decision to risk it all for family, faith and country. This film unfolds the (hidden) true story of 1920's Cristeros War.",
+      "addedAt": "2026-12-26T00:51:37+00:00",
+      "tmdbId": 96399,
+      "poster": "https://image.tmdb.org/t/p/w500/7jgh0ej04j98q2NFpSZLlpDazUo.jpg",
+      "genres": [
+        36,
+        18,
+        28,
+        10752
+      ],
+      "cast": [
+        {
+          "id": 52605,
+          "name": "Eva Longoria"
+        },
+        {
+          "id": 1271,
+          "name": "Andy Garcia"
+        },
+        {
+          "id": 25072,
+          "name": "Oscar Isaac"
+        },
+        {
+          "id": 11390,
+          "name": "Peter O'Toole"
+        },
+        {
+          "id": 2049,
+          "name": "Rubén Blades"
+        },
+        {
+          "id": 5887,
+          "name": "Catalina Sandino Moreno"
+        }
+      ],
+      "overviewEn": "A chronicle of the Cristeros War (1926-1929), which was touched off by a rebellion against the Mexican government's attempt to secularize the country."
+    },
     {
       "title": "Gremlins the Rough Cut V3 3 2 1",
       "originalTitle": "",
