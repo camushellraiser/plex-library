@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:00:06+00:00",
+  "updatedAt": "2026-12-26T06:00:07+00:00",
   "movies": [
     {
       "title": "For Greater Glory: The True Story of Cristiada",
@@ -369,18 +369,45 @@
       "overviewEn": "Follows a prehistoric arachnid that terrifies a stranded group of campers who hike into the wrong woods. Based on the spine-tingling horror novel from the actor best known as \"Murr\" on TV's Impractical Jokers."
     },
     {
-      "title": "The Newcomer",
-      "originalTitle": "",
-      "year": null,
-      "overview": "It's a tale of group acceptance and it's outcome.",
+      "title": "Newcomer",
+      "originalTitle": "Newcomer",
+      "year": 2015,
+      "overview": "When a rookie operative's mistake costs the lives of his entire team, he's forced on the run and must piece together the truth by re-creating the events of the ill-fated mission with only the audio recording to guide him.",
       "addedAt": "2026-12-20T20:12:37+00:00",
-      "tmdbId": 351303,
-      "poster": "",
+      "tmdbId": 386465,
+      "poster": "https://image.tmdb.org/t/p/w500/4y76xaimxZa6NNosqysVK81Cq9q.jpg",
       "genres": [
-        16
+        80,
+        18,
+        53
       ],
-      "cast": [],
-      "overviewEn": "Made circa the era when a panda was the current zoological stellar attraction (and rarity) in American zoos. Here, a baby panda is getting all the attention in the zoo by visitors and staff, and this rouses jealously in the other animals, especially the lion. The lion breaks out of its cage and is chasing the panda around the zoo (with a meal in mind) but the panda is rescued by a kangaroo."
+      "cast": [
+        {
+          "id": 559622,
+          "name": "James Floyd"
+        },
+        {
+          "id": 1385600,
+          "name": "Noémie Merlant"
+        },
+        {
+          "id": 57829,
+          "name": "Anthony LaPaglia"
+        },
+        {
+          "id": 31648,
+          "name": "Dragan Mićanović"
+        },
+        {
+          "id": 110979,
+          "name": "Ljubomir Bandović"
+        },
+        {
+          "id": 109322,
+          "name": "Jefferson Hall"
+        }
+      ],
+      "overviewEn": "When a rookie operative's mistake costs the lives of his entire team, he's forced on the run and must piece together the truth by re-creating the events of the ill-fated mission with only the audio recording to guide him."
     },
     {
       "title": "Rain Catcher",
