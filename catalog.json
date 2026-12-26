@@ -1,47 +1,6 @@
 {
-  "updatedAt": "2026-12-26T01:00:06+00:00",
+  "updatedAt": "2026-12-26T05:00:06+00:00",
   "movies": [
-    {
-      "title": "Gremlins",
-      "originalTitle": "",
-      "year": null,
-      "overview": "",
-      "addedAt": "2026-12-26T00:55:05+00:00",
-      "tmdbId": 927,
-      "poster": "https://image.tmdb.org/t/p/w500/72Y1X9pMSjXQ7mKB6pBEoMhL0OQ.jpg",
-      "genres": [
-        14,
-        27,
-        35
-      ],
-      "cast": [
-        {
-          "id": 16170,
-          "name": "Zach Galligan"
-        },
-        {
-          "id": 16171,
-          "name": "Phoebe Cates"
-        },
-        {
-          "id": 16166,
-          "name": "Hoyt Axton"
-        },
-        {
-          "id": 1070,
-          "name": "Frances Lee McCain"
-        },
-        {
-          "id": 3034,
-          "name": "Corey Feldman"
-        },
-        {
-          "id": 16103,
-          "name": "Keye Luke"
-        }
-      ],
-      "overviewEn": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve."
-    },
     {
       "title": "For Greater Glory: The True Story of Cristiada",
       "originalTitle": "",
@@ -85,17 +44,6 @@
       "overviewEn": "A chronicle of the Cristeros War (1926-1929), which was touched off by a rebellion against the Mexican government's attempt to secularize the country."
     },
     {
-      "title": "Gremlins the Rough Cut V3 3 2 1",
-      "originalTitle": "",
-      "year": null,
-      "overview": "",
-      "addedAt": "2026-12-25T21:58:11+00:00",
-      "tmdbId": null,
-      "poster": "",
-      "genres": [],
-      "cast": []
-    },
-    {
       "title": "How the Grinch Stole Christmas",
       "originalTitle": "",
       "year": 2000,
@@ -137,15 +85,45 @@
       "overviewEn": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart..."
     },
     {
-      "title": "Untitled Cliff Booth Movie",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "originalTitle": "",
       "year": 2026,
-      "overview": "",
+      "overview": "Los Angeles, 1977, eight years after the events of Once Upon a Time in Hollywood. Former stuntman Cliff Booth (Brad Pitt) now makes his living doing odd jobs and quietly fixing problems for Hollywood's elite. When talent agent Karen Crosby (Elizabeth Debicki) calls him about her client, TV star Charlie Peters (Scott Caan), the job pulls Cliff into a crime story involving the Verdusco brothers, a pair of gangsters causing chaos across the city.",
       "addedAt": "2026-12-23T16:43:27+00:00",
-      "tmdbId": null,
-      "poster": "",
-      "genres": [],
-      "cast": []
+      "tmdbId": 1457866,
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "genres": [
+        35,
+        18,
+        80
+      ],
+      "cast": [
+        {
+          "id": 287,
+          "name": "Brad Pitt"
+        },
+        {
+          "id": 1133349,
+          "name": "Elizabeth Debicki"
+        },
+        {
+          "id": 1894,
+          "name": "Scott Caan"
+        },
+        {
+          "id": 1639847,
+          "name": "Yahya Abdul-Mateen II"
+        },
+        {
+          "id": 17832,
+          "name": "Carla Gugino"
+        },
+        {
+          "id": 27811,
+          "name": "Peter Weller"
+        }
+      ],
+      "overviewEn": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
     },
     {
       "title": "Trauma or, Monsters All",
