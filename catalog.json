@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-26T06:00:07+00:00",
+  "updatedAt": "2026-12-26T07:00:06+00:00",
   "movies": [
+    {
+      "title": "Club Kid",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "A New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "addedAt": "2026-12-26T06:08:11+00:00",
+      "tmdbId": 1585239,
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "genres": [
+        18,
+        35
+      ],
+      "cast": [
+        {
+          "id": 1760947,
+          "name": "Jordan Firstman"
+        },
+        {
+          "id": 5171095,
+          "name": "Reggie Absolom"
+        },
+        {
+          "id": 1289968,
+          "name": "Cara Delevingne"
+        },
+        {
+          "id": 1413390,
+          "name": "Diego Calva"
+        },
+        {
+          "id": 1532312,
+          "name": "Kirby Howell-Baptiste"
+        },
+        {
+          "id": 13023,
+          "name": "Colleen Camp"
+        }
+      ],
+      "overviewEn": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+    },
     {
       "title": "For Greater Glory: The True Story of Cristiada",
       "originalTitle": "",
