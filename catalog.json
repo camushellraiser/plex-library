@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-27T16:00:05+00:00",
+  "updatedAt": "2026-12-27T17:00:04+00:00",
   "movies": [
+    {
+      "title": "Ebenezer",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "In early Victorian London, the miserly businessman Ebenezer Scrooge (Johnny Depp) is confronted with visions of his past, present and future that push him toward a chance at redemption. Ian McKellen plays Jacob Marley, Rupert Grint plays Bob Cratchit, and Andrea Riseborough and Tramell Tillman play the Ghosts of Christmas Past and Present. A dark fantasy take on Charles Dickens's A Christmas Carol, directed by Ti West.",
+      "addedAt": "2026-12-27T16:45:26+00:00",
+      "tmdbId": 1567605,
+      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "genres": [
+        14,
+        35
+      ],
+      "cast": [
+        {
+          "id": 85,
+          "name": "Johnny Depp"
+        },
+        {
+          "id": 10989,
+          "name": "Rupert Grint"
+        },
+        {
+          "id": 1315036,
+          "name": "Daisy Ridley"
+        },
+        {
+          "id": 1327,
+          "name": "Ian McKellen"
+        },
+        {
+          "id": 127558,
+          "name": "Andrea Riseborough"
+        },
+        {
+          "id": 237455,
+          "name": "Sam Claflin"
+        }
+      ],
+      "overviewEn": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness."
+    },
     {
       "title": "Rammstein: Live in Mexico City",
       "originalTitle": "",
