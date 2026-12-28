@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-27T17:00:04+00:00",
+  "updatedAt": "2026-12-28T08:00:06+00:00",
   "movies": [
+    {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "originalTitle": "",
+      "year": 2022,
+      "overview": "Doctor Strange teams up with a mysterious teenage girl who can travel across multiverses, to battle other-universe versions of himself which threaten to wipe out the multiverse. They seek help from the Scarlet Witch, Wong and others.",
+      "addedAt": "2026-12-28T07:49:41+00:00",
+      "tmdbId": 453395,
+      "poster": "https://image.tmdb.org/t/p/w500/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
+      "genres": [
+        14,
+        28,
+        12
+      ],
+      "cast": [
+        {
+          "id": 71580,
+          "name": "Benedict Cumberbatch"
+        },
+        {
+          "id": 1912381,
+          "name": "Xochitl Gomez"
+        },
+        {
+          "id": 550843,
+          "name": "Elizabeth Olsen"
+        },
+        {
+          "id": 5294,
+          "name": "Chiwetel Ejiofor"
+        },
+        {
+          "id": 30082,
+          "name": "Benedict Wong"
+        },
+        {
+          "id": 53714,
+          "name": "Rachel McAdams"
+        }
+      ],
+      "overviewEn": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary."
+    },
     {
       "title": "Ebenezer",
       "originalTitle": "",
