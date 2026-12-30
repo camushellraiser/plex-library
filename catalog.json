@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-30T17:00:03+00:00",
+  "updatedAt": "2026-12-30T20:00:08+00:00",
   "movies": [
+    {
+      "title": "The Life of Jesus",
+      "originalTitle": "La Vie de Jésus",
+      "year": 1997,
+      "overview": "Unemployed youth in northern France pass time aimlessly, venting aggression towards Arab immigrants. Freddy's love for cashier Marie leads his group to target Kader, who proposes to her, committing a horrific act that seals Kader's fate.",
+      "addedAt": "2026-12-30T19:51:10+00:00",
+      "tmdbId": 27067,
+      "poster": "https://image.tmdb.org/t/p/w500/mY7yWPN61wqpCIGVtNjInGidyJk.jpg",
+      "genres": [
+        18
+      ],
+      "cast": [
+        {
+          "id": 96865,
+          "name": "David Douche"
+        },
+        {
+          "id": 96866,
+          "name": "Marjorie Cottreel"
+        },
+        {
+          "id": 96867,
+          "name": "Kader Chaatouf"
+        },
+        {
+          "id": 96868,
+          "name": "Sébastien Delbaere"
+        },
+        {
+          "id": 96869,
+          "name": "Samuel Boidin"
+        },
+        {
+          "id": 96870,
+          "name": "Steve Smagghe"
+        }
+      ],
+      "overviewEn": "Twenty-something Freddy is becalmed in a podunk French village where the only sign of life is the local amateur brass band and youth aimlessly roaming around the countryside on scooters. He has an intense sexual connection with his girlfriend but has no joy or passion to give her. When she falls for a handsome Arab youth a tragedy unfolds."
+    },
     {
       "title": "Doctor Strange in the Multiverse of Madness",
       "originalTitle": "",
