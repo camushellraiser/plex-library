@@ -1,44 +1,57 @@
 {
-  "updatedAt": "2026-12-31T10:00:05+00:00",
+  "updatedAt": "2026-12-31T22:00:05+00:00",
   "movies": [
     {
-      "title": "The Life of Jesus",
-      "originalTitle": "La Vie de Jésus",
-      "year": 1997,
-      "overview": "Unemployed youth in northern France pass time aimlessly, venting aggression towards Arab immigrants. Freddy's love for cashier Marie leads his group to target Kader, who proposes to her, committing a horrific act that seals Kader's fate.",
-      "addedAt": "2026-12-30T19:51:10+00:00",
-      "tmdbId": 27067,
-      "poster": "https://image.tmdb.org/t/p/w500/mY7yWPN61wqpCIGVtNjInGidyJk.jpg",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "addedAt": "2026-12-31T21:41:54+00:00",
+      "tmdbId": 1300968,
+      "poster": "https://image.tmdb.org/t/p/w500/xjwf3vDcE2pYSu0RRLTU65tIhsX.jpg",
       "genres": [
-        18
+        878,
+        28,
+        12
       ],
       "cast": [
         {
-          "id": 96865,
-          "name": "David Douche"
+          "id": 4744857,
+          "name": "Joseph Zada"
         },
         {
-          "id": 96866,
-          "name": "Marjorie Cottreel"
+          "id": 88124,
+          "name": "Jesse Plemons"
         },
         {
-          "id": 96867,
-          "name": "Kader Chaatouf"
+          "id": 1172108,
+          "name": "Mckenna Grace"
         },
         {
-          "id": 96868,
-          "name": "Sébastien Delbaere"
+          "id": 5469,
+          "name": "Ralph Fiennes"
         },
         {
-          "id": 96869,
-          "name": "Samuel Boidin"
+          "id": 515,
+          "name": "Glenn Close"
         },
         {
-          "id": 96870,
-          "name": "Steve Smagghe"
+          "id": 1842860,
+          "name": "Whitney Peak"
         }
       ],
-      "overviewEn": "Twenty-something Freddy is becalmed in a podunk French village where the only sign of life is the local amateur brass band and youth aimlessly roaming around the countryside on scooters. He has an intense sexual connection with his girlfriend but has no joy or passion to give her. When she falls for a handsome Arab youth a tragedy unfolds."
+      "overviewEn": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever."
+    },
+    {
+      "title": "La vida de Jesús",
+      "originalTitle": "",
+      "year": null,
+      "overview": "",
+      "addedAt": "2026-12-30T19:51:10+00:00",
+      "tmdbId": null,
+      "poster": "",
+      "genres": [],
+      "cast": []
     },
     {
       "title": "Doctor Strange in the Multiverse of Madness",
