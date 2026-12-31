@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-31T22:00:05+00:00",
+  "updatedAt": "2026-12-31T23:00:05+00:00",
   "movies": [
+    {
+      "title": "Focker In-Law",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "When Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos.",
+      "addedAt": "2026-12-31T22:36:06+00:00",
+      "tmdbId": 1400336,
+      "poster": "https://image.tmdb.org/t/p/w500/3WtMvpa21veH78hTvXATpuyA2N.jpg",
+      "genres": [
+        35,
+        10749
+      ],
+      "cast": [
+        {
+          "id": 7399,
+          "name": "Ben Stiller"
+        },
+        {
+          "id": 226001,
+          "name": "Ariana Grande"
+        },
+        {
+          "id": 380,
+          "name": "Robert De Niro"
+        },
+        {
+          "id": 61263,
+          "name": "Skyler Gisondo"
+        },
+        {
+          "id": 10399,
+          "name": "Teri Polo"
+        },
+        {
+          "id": 1496393,
+          "name": "Beanie Feldstein"
+        }
+      ],
+      "overviewEn": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party."
+    },
     {
       "title": "The Hunger Games: Sunrise on the Reaping",
       "originalTitle": "",
