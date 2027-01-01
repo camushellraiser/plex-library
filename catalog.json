@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-31T23:00:05+00:00",
+  "updatedAt": "2027-01-01T20:00:06+00:00",
   "movies": [
+    {
+      "title": "Avengers: Doomsday",
+      "originalTitle": "",
+      "year": 2026,
+      "overview": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+      "addedAt": "2027-01-01T19:34:09+00:00",
+      "tmdbId": 1003596,
+      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "genres": [
+        878,
+        28,
+        12
+      ],
+      "cast": [
+        {
+          "id": 3223,
+          "name": "Robert Downey Jr."
+        },
+        {
+          "id": 16828,
+          "name": "Chris Evans"
+        },
+        {
+          "id": 74568,
+          "name": "Chris Hemsworth"
+        },
+        {
+          "id": 1253360,
+          "name": "Pedro Pascal"
+        },
+        {
+          "id": 22226,
+          "name": "Paul Rudd"
+        },
+        {
+          "id": 53650,
+          "name": "Anthony Mackie"
+        }
+      ],
+      "overviewEn": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+    },
     {
       "title": "Focker In-Law",
       "originalTitle": "",
